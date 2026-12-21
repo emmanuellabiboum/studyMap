@@ -1,4 +1,4 @@
-# Rapport du scraper — 2026-12-15
+# Rapport du scraper — 2026-12-21
 
 - INFO Chevening Scholarship: lien OK, aucune date limite trouvée
 - AVERTISSEMENT Erasmus Mundus: non vérifiée — interdit par robots.txt (ou robots.txt inaccessible)
