@@ -1,8 +1,8 @@
-# Rapport du scraper — 2026-12-21
+# Rapport du scraper — 2026-12-28
 
 - INFO Chevening Scholarship: lien OK, aucune date limite trouvée
-- AVERTISSEMENT Erasmus Mundus: non vérifiée — interdit par robots.txt (ou robots.txt inaccessible)
-- AVERTISSEMENT DAAD Scholarship: non vérifiée — interdit par robots.txt (ou robots.txt inaccessible)
+- INFO Erasmus Mundus: lien OK, aucune date limite trouvée
+- INFO DAAD Scholarship: lien OK, aucune date limite trouvée
 - INFO Fulbright Scholarship: lien OK, aucune date limite trouvée
 - AVERTISSEMENT Australia Awards: non vérifiée — interdit par robots.txt (ou robots.txt inaccessible)
 - INFO Commonwealth Scholarship: lien OK, aucune date limite trouvée
